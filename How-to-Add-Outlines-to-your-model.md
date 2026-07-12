@@ -1,12 +1,30 @@
 # How to Add Outlines to your model
 
-**Note:** Outline support is only available from **Studio Eleven version 1.3** and above.
+**Note:** 
+- Outline support is only available from **Studio Eleven version 1.3** and above.
+- In the guide, you'll see two different models in the screenshots; ignore them and assume that it's always the same model.
+
 
 ---
 
 ## 1. Prepare Your Model
 
-Before adding outlines, you need to **duplicate the faces** of the meshes you want to outline.
+Before adding outlines, you need to check that the vertex colors of your model are correct.
+
+### Check Vertex color
+1. Enable Viewport shading
+2. Click on any mesh (you'll have to check each of your meshes anyway)
+<img src="https://github.com/user-attachments/assets/c9079f35-e7cd-46ab-a758-84939189c640" width="40%" />
+  
+3. Turn on vertex Paint  
+Note: If the mesh appears completely black, that means your vertex paint is correct, and you can move on to the next mesh. (If you have more than one.)
+If the mesh isn't completely black, it means your vertex paint is incorrect, and you need to fix it. Follow this:
+ - 1. Click on the white square and change the color so that it's completely black  
+ - 2. Click on "Paint" and select "Set Vertex Color." Once you've done that, the mesh will turn completely black, which means your mesh is fixed! You can move on to the next mesh (if you have more than one).
+<img src="https://github.com/user-attachments/assets/6dc501d8-ed85-4c78-b0a5-fd995e8efeb2" width="40%" />
+<img src="https://github.com/user-attachments/assets/36b21a93-ad7a-4baf-a90b-d0f8ad58e200" width="40%" />
+
+Once all the vertex colors for each mesh are black, you can move on to duplicating the faces
 
 ### Duplicate Selected
 1. Select the mesh you want to outline.
@@ -52,7 +70,7 @@ You can verify if your mesh has duplicated faces in two ways:
 
 ---
 
-## 3 Save your .xpck and try in game
+## 3 Save your .xc and try in game
 
 <img src="https://github.com/user-attachments/assets/2a502023-cdc8-49b7-85b4-f7d744ccb475" width="50%" />
 
