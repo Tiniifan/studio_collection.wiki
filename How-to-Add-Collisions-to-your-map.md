@@ -2,7 +2,7 @@
 
 **Note:**
 - Auto Collision Generator support is only available from **Studio Eleven version 1.3** and above.
-- Automatic collision generation is only supported on games where collisions are handled through **PRM-type meshes**: **Inazuma Eleven Go**, **Inazuma Eleven Go Chrono Stone**, and **Inazuma Eleven Go Galaxy**.
+- Automatic collision generation is only supported on games where collisions are handled through **PRM meshes** like **Inazuma Eleven Go**, **Inazuma Eleven Go Chrono Stone**, and **Inazuma Eleven Go Galaxy**.
 
 ---
 
